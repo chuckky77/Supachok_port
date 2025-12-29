@@ -1,12 +1,16 @@
 body {
     margin: 0;
-    height: 100vh;
-    background-image: url("img/bg.jpg");
-    background-size: cover;
+}
+
+.Profile {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("img/bg-profile.png");
+    background-size: 200% 200%;
     background-position: center;
     background-repeat: no-repeat;
-
-    background-size: 200% 200%;
     animation: gradientMove 10s ease infinite;
 }
 
@@ -88,7 +92,126 @@ body {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    padding: 40px;
+    padding: 40px 40px 80px 40px;
     margin-top: 100px;
+}
+
+.about-section {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("img/bg-about.jpg");
+    background-size: 200% 200%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}  
+     
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 100px 100px 100px 200px;
+    align-items: flex-start;
+}
+
+.who {
+    display: inline-block;
+    background-color: darkcyan;
+    border-radius: 20px;
+    padding: 12px 24px;
+    box-shadow:
+        0 0 15px rgba(0, 198, 255, 0.7),
+        0 0 30px aqua,
+        0 0 60px white;
+}
+
+.sub-who {
+    font-size: 25px;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: aliceblue;
+}
+
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about {
+    position: relative; 
+    background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 12px 24px 12px 36px;
+    margin: 0 300px 0 0;
+    border: 1.5px solid rgba(200, 200, 200, 0.6);
+}
+
+
+.sub-about {
+    color: aliceblue;
+    line-height: 1.8;
+}
+
+.img-about {
+    position: absolute;
+    bottom: -150px;   
+    right: -200px;
+
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+
+    z-index: 2;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.about-bottom {
+    margin: 0 250px 0 0;
+    color: aliceblue;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    opacity: 0.85;
+    line-height: 1.8;
+}
+
+.p-about {
+    margin: 0 0 0 35px;
+}
+
+.decor {
+    position: absolute;
+    width: 120px;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.abs-1 {
+    width: 300px;
+    bottom: 220px;
+    right: 170px;
+}
+
+.gear-1 {
+    bottom: 80px;
+    right: 480px;
+    animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.about,
+.who {
+  position: relative;
+  z-index: 2;
 }
 
