@@ -43,6 +43,12 @@ body {
     height: auto;
     z-index: 1;
     margin: 0px 150px 0px 0px;
+    transition: transform 0.4s ease;
+}
+
+
+.header_jump:hover {
+    transform: scale(1.12);
 }
 
 .nav_bar {
@@ -84,9 +90,37 @@ body {
 }
 
 .button {
-    text-decoration: none;
-    color: rgb(255, 255, 255);
+  position: relative;
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  transition: color 0.3s ease;
 }
+
+/* hover = เปลี่ยนสี */
+.button:hover {
+  color: rgb(0, 253, 253);
+  text-shadow: 0 0 15px #00ffff;
+}
+
+/* เส้น underline */
+.button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00ffff;
+  box-shadow: 0 0 10px #00ffff;
+  transition: width 0.3s ease;
+}
+
+/* แสดงเส้นเฉพาะปุ่มที่ active */
+.button.active::after {
+  width: 100%;
+}
+
 
 .header {
     display: flex;
@@ -101,12 +135,8 @@ body {
     position: relative;
     overflow: hidden;
 
-    background-image: url("img/bg-about.jpg");
-    background-size: 200% 200%;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    position: relative;
+    background-color: #071b26;    
+    background-blend-mode: screen;
 }  
      
 
@@ -114,7 +144,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 40px;
-    padding: 100px 100px 100px 200px;
+    padding: 100px 100px 200px 200px;
     align-items: flex-start;
 }
 
@@ -124,9 +154,9 @@ body {
     border-radius: 20px;
     padding: 12px 24px;
     box-shadow:
-        0 0 15px rgba(0, 198, 255, 0.7),
+        0 0 15px rgba(243, 246, 247, 0.7),
         0 0 30px aqua,
-        0 0 60px white;
+        0 0 60px rgb(13, 13, 14);
 }
 
 .sub-who {
@@ -143,13 +173,22 @@ body {
 }
 
 .about {
-    position: relative; 
-    background-color: rgba(255, 255, 255, 0.25);
-    backdrop-filter: blur(10px);
-    border-radius: 15px;
-    padding: 12px 24px 12px 36px;
+    position: relative;
+    z-index: 3;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(26px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+
+    border-radius: 18px;
+    padding: 20px 28px 20px 36px;
     margin: 0 300px 0 0;
-    border: 1.5px solid rgba(200, 200, 200, 0.6);
+
+    border: 1.5px solid rgba(200, 200, 200, 0.45);
+
+    box-shadow:
+      0 20px 40px rgba(0, 0, 0, 0.25),
+      inset 0 0 0.5px rgba(255,255,255,0.6);
 }
 
 
@@ -169,6 +208,12 @@ body {
 
     z-index: 2;
     box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    filter: drop-shadow(0 0 12px rgba(250, 250, 250, 0.6));
+    transition: transform 0.4s ease;
+}
+
+.img-about:hover {
+    transform: scale(1.15);
 }
 
 .about-bottom {
@@ -189,29 +234,178 @@ body {
     width: 120px;
     opacity: 0.6;
     pointer-events: none;
-    z-index: 0;
 }
 
 .abs-1 {
     width: 300px;
-    bottom: 220px;
-    right: 170px;
+    bottom: -30px;
+    right: -250px;
+    z-index: 1;
+    filter: drop-shadow(0 0 12px rgba(250, 250, 250, 0.6));
 }
 
 .gear-1 {
-    bottom: 80px;
-    right: 480px;
+    width: 120px;
+    bottom: -200px;
+    right: 40px;
+    z-index: 3;
     animation: spin 20s linear infinite;
+    filter: drop-shadow(0 0 12px rgba(0, 0, 0, 0.6));
 }
+
 
 @keyframes spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
 }
 
-.about,
-.who {
-  position: relative;
-  z-index: 2;
+.edu-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-height: 100vh;
+
+    background-color: #071b26;    
+    background-blend-mode: screen;
+
+    padding: 190px 0 50px 0;
+    overflow: hidden;
+
+    scroll-margin-top: 120px;
 }
 
+.edu-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("img/grid.svg") center / 150% no-repeat;
+    opacity: 0.25;         
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+.edu-title {
+    display: inline-block;
+    text-align: center;
+    background-color: darkcyan;
+    box-shadow:
+        0 0 15px rgba(243, 246, 247, 0.7),
+        0 0 30px aqua,
+        0 0 60px rgb(13, 13, 14);
+    border-radius: 20px;
+    padding: 12px 24px;
+    margin: 50px;
+    font-size: 25px;
+    font-family: 'Poppins', sans-serif;
+    margin: 0 0 70px 0;
+    color: aliceblue;
+    position: relative;
+    z-index: 2;
+}
+
+.edu-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    position: relative;
+    z-index: 2;
+}
+
+/* item โรงเรียน */
+.edu-item {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+/* โลโก้ */
+.edu-logo {
+    width: 140px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* hover ขยาย */
+.edu-item:hover .edu-logo {
+    transform: scale(1.12);
+}
+
+/* กล่องรายละเอียด */
+.edu-info {
+    position: absolute;
+    top: 115%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    border-radius: 12px;
+    padding: 12px 18px;
+    width: 220px;
+    border: 1.5px solid rgba(200, 200, 200, 0.45);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.edu-info h3 {
+    color: #00ffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.edu-info p {
+    color: aliceblue;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* แสดงตอน hover */
+.edu-item:hover .edu-info {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    box-shadow: 0 15px 30px rgba(25, 213, 238, 0.25);
+}
+
+/* ลูกศร */
+.edu-arrow {
+    width: 100px;
+    opacity: 0.7;
+    filter: drop-shadow(0 0 12px rgba(253, 255, 255, 0.219));
+}
+
+.act-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-height: 100vh;
+
+    background-color: #071b26;    
+    background-blend-mode: screen;
+
+    padding: 150px 0 50px 0;
+    overflow: hidden;
+}
+
+.act-title {
+    display: inline-block;
+    text-align: center;
+    background-color: darkcyan;
+    box-shadow:
+        0 0 15px rgba(243, 246, 247, 0.7),
+        0 0 30px aqua,
+        0 0 60px rgb(13, 13, 14);
+    border-radius: 20px;
+    padding: 12px 24px;
+    margin: 50px;
+    font-size: 25px;
+    font-family: 'Poppins', sans-serif;
+    margin: 0 0 70px 0;
+    color: aliceblue;
+    position: relative;
+    z-index: 2;
+}

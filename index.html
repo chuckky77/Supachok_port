@@ -14,10 +14,10 @@
         <div class="nav_bar">
             <h1 class="logo">Portfolio</h1>
             <div class="bar_style">
-                <a href="index.html" class="button">Profile</a>
-                <a href="Activity.html" class="button">Activity</a>
-                <a href="Certification.html" class="button">Certification</a>
-                <a href="Contact.html" class="button">Contact</a>
+            <a href="#profile" class="button active">Profile</a>
+            <a href="#activity" class="button">Activity</a>
+            <a href="#certification" class="button">Certification</a>
+            <a href="#contact" class="button">Contact</a>
             </div>
         </div>
 
@@ -28,7 +28,8 @@
         </div>
     </div>
 
-    <div class="about-section">
+
+    <section class="about-section" id="profile">
         <div class="about-content">
             <div class="who">
                 <h1 class="sub-who">Who am I ?</h1>
@@ -42,7 +43,11 @@
                             ของผมสบายผมถึงได้มาอยู่ตรงนี้และเป้าหมายผมคือ วิศวกรรมคอมพิวเตอร์ ครับ !!!
                         </h2>
                     </div>
-                    <img src="img/tobeit.jpg" class="img-about">
+                    <div class="img-about-frame">
+                        <img src="img/tobeit.jpg" class="img-about">
+                    </div>
+                    <img src="img/abstract.svg" class="decor abs-1">
+                    <img src="img/gear.svg" class="decor gear-1">
                 </div>
             </div>
 
@@ -51,11 +56,54 @@
                     The winner is a loser Who didn't give up - Supachok
                 </p>
             </div>
-            <img src="img/abstract.svg" class="decor abs-1">
-            <img src="img/gear.svg" class="decor gear-1">
         </div>
-    </div>
+    </section>
 
-  
+    <section class="edu-section">
+        <h1 class="edu-title">Education</h1>
+
+        <div class="edu-container">
+
+            <!-- โรงเรียนที่ 1 -->
+            <div class="edu-item">
+                <img src="img/PWlogo.png" class="edu-logo" alt="school 1">
+
+                <div class="edu-info">
+                    <h3>ประชาราษฏร์อุปถัมภ์วิทยา</h3>
+                    <p>ระดับประถมศึกษา (2557-2563) <br> GPAX : 4.00</p>
+                </div>
+            </div>
+
+            <img src="img/arrow.svg" class="edu-arrow">
+
+            <!-- โรงเรียนที่ 2 -->
+            <div class="edu-item">
+                <img src="img/SBPlogo.png" class="edu-logo" alt="school 2">
+
+                <div class="edu-info">
+                    <h3>เศรษฐบุตรบำเพ็ญ</h3>
+                    <p>ระดับมัธยมศึกษา (2563-2566) <br> GPAX : 3.93</p>
+                </div>
+            </div>
+
+            <img src="img/arrow.svg" class="edu-arrow">
+
+            <!-- โรงเรียนที่ 3 -->
+            <div class="edu-item">
+                <img src="img/SBPlogo.png" class="edu-logo" alt="school 3">
+
+                <div class="edu-info">
+                    <h3>เศรษฐบุตรบำเพ็ญ</h3>
+                    <p>ระดับมัธยมศึกษา (2566-2568) <br> GPAX : 3.85</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="act-section" id="activity">
+        <h1 class="act-title">Activity</h1>
+    </section>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
