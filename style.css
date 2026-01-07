@@ -1,5 +1,6 @@
 body {
     margin: 0;
+    background-color: #071b26;    
 }
 
 .Profile {
@@ -12,6 +13,8 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     animation: gradientMove 10s ease infinite;
+    border-radius: 0 0 200px 200px;
+    overflow: hidden;
 }
 
 @keyframes gradientMove {
@@ -208,7 +211,7 @@ body {
 
     z-index: 2;
     box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-    filter: drop-shadow(0 0 12px rgba(250, 250, 250, 0.6));
+   
     transition: transform 0.4s ease;
 }
 
@@ -391,7 +394,170 @@ body {
     overflow: hidden;
 }
 
+.act-section {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    min-height: 100vh;
+    padding-top: 20px;    
+    padding-bottom: 80px;
+
+    gap: 20px;
+    background-color: #071b26;
+    overflow: hidden;
+}
+
 .act-title {
+    display: inline-block;
+    text-align: center;
+    background-color: darkcyan;
+    box-shadow:
+        0 0 15px rgba(243, 246, 247, 0.7),
+        0 0 30px aqua,
+        0 0 60px rgb(13, 13, 14);
+    border-radius: 20px;
+    padding: 12px 24px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-family: 'Poppins', sans-serif;
+    color: aliceblue;
+    position: relative;
+    z-index: 2;
+}
+
+.act-desc {
+    color: #fafafa;             
+    font-size: 20px;
+    text-align: center;
+    margin-top: -5px;            
+    margin-bottom: 30px;       
+    font-family: 'Poppins', sans-serif;
+    opacity: 0.9;
+}
+
+.act-slider {
+    position: relative;
+    max-width: 1000px;
+    margin: 30px auto 0; 
+}
+
+.act-track {
+    display: flex;
+    gap: 30px;
+    transition: transform 0.6s ease;
+}
+
+.act-card {
+    width: 300px;
+    height: 200px;
+    border-radius: 18px;    
+    overflow: hidden;       
+    flex-shrink: 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.act-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+}
+
+.act-card:hover img {
+    transform: scale(1.12);
+}
+
+.act-viewport {
+    width: 960px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.slide-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    font-size: 32px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.slide-btn.left {
+    left: -70px;   /* ออกไปนอกกรอบรูป */
+}
+
+.slide-btn.right {
+    right: -70px;
+}
+
+.slide-btn:hover {
+    background: rgba(0,255,255,0.7);
+}
+
+.act-info-box {
+    margin-top: 30px;
+    width: 960px;           /* ยาวเท่า viewport รูป */
+    padding: 20px 30px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 15px 30px rgba(25, 213, 238, 0.25);
+
+    color: white;
+    text-align: left;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+/* ตอน active (hover รูป) */
+.act-info-box.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#actInfoTitle {
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #00ffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+#actInfoMeta {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.8;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cert-section {
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-height: 100vh;
+
+    background-color: #071b26;    
+    background-blend-mode: screen;
+
+    padding: 50px 0 50px 0;
+    overflow: hidden;
+
+    scroll-margin-top: 120px;
+}
+
+.cert-title {
     display: inline-block;
     text-align: center;
     background-color: darkcyan;
@@ -408,4 +574,124 @@ body {
     color: aliceblue;
     position: relative;
     z-index: 2;
+}
+
+.cert-desc {
+    color: #fafafa;             
+    font-size: 20px;
+    text-align: center;
+    margin-top: -5px;            
+    margin-bottom: 30px;       
+    font-family: 'Poppins', sans-serif;
+    opacity: 0.9;
+}
+
+.cert-slider {
+    position: relative;
+    max-width: 1000px;
+    margin: 30px auto 0; 
+}
+
+.cert-viewport {
+    width: 960px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.cert-track {
+    display: flex;
+    gap: 30px;
+    transition: transform 0.6s ease;
+}
+
+.cert-card {
+    width: 300px;
+    height: 200px;
+    border-radius: 18px;    
+    overflow: hidden;       
+    flex-shrink: 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.cert-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.cert-card:hover img {
+  transform: scale(1.1);
+}
+
+.cert-info-box {
+    margin-top: 30px;
+    width: 960px;           /* ยาวเท่า viewport รูป */
+    padding: 20px 30px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 15px 30px rgba(25, 213, 238, 0.25);
+
+    color: white;
+    text-align: left;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.cert-info-box.active {
+  opacity: 1;
+}
+
+#certInfoTitle {
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #00ffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+#certInfoMeta {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.8;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-section {
+  min-height: 60vh;
+  background: linear-gradient(to bottom, #071b26, #041018);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.contact-icons {
+  display: flex;
+  gap: 60px;
+}
+
+.contact-icons a {
+  font-size: 50px;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.contact-icons a:hover {
+  color: cyan;
+  transform: scale(1.15);
+}
+
+.contact-email {
+  font-size: 20px;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.contact-email span {
+  font-weight: 500;
 }

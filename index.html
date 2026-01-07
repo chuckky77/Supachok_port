@@ -6,6 +6,7 @@
     <title>Supachok</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
 </head>
 <body>
@@ -101,8 +102,75 @@
     </section>
 
     <section class="act-section" id="activity">
-        <h1 class="act-title">Activity</h1>
+        <h2 class="act-title">Activities</h2>
+        <p class="act-desc">นี่คือกิจกรรมทั้งหมดที่ผมภาคภูมิใจ</p>
+
+        <div class="act-slider">
+            <button class="slide-btn left">&#10094;</button>
+
+            <div class="act-viewport">
+                <div class="act-track" id="actTrack">
+                    <!-- JS -->
+                </div>
+            </div>
+
+            <button class="slide-btn right">&#10095;</button>
+        </div>
+
+        <!-- กล่องคำอธิบาย -->
+        <div class="act-info-box">
+            <h3 id="actInfoTitle"></h3>
+            <p id="actInfoDesc"></p>
+            <p id="actInfoMeta"></p>
+        </div>
     </section>
+
+    <section class="cert-section" id="certification">
+        <h2 class="cert-title">Certifications</h2>
+        <p class="cert-desc">ใบประกาศนียบัตรและผลงานที่ได้รับ</p>
+
+        <div class="cert-slider">
+            <button class="slide-btn left cert-prev">&#10094;</button>
+
+            <div class="cert-viewport">
+            <div class="cert-track" id="certTrack">
+                <!-- JS -->
+            </div>
+            </div>
+
+            <button class="slide-btn right cert-next">&#10095;</button>
+        </div>
+
+        <div class="cert-info-box">
+            <h3 id="certInfoTitle"></h3>
+            <p id="certInfoDesc"></p>
+            <p id="certInfoMeta"></p>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-icons">
+            <a href="https://www.instagram.com/suqachok?igsh=cG9maDd2d2xueTN6&utm_source=qr" target="_blank">
+            <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/supachok.sawangsuk?" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.tiktok.com/@sagurr3144?_r=1&_t=ZS-92sWzDD2Gd3" target="_blank">
+            <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://github.com/chuckky77" target="_blank">
+            <i class="fab fa-github"></i>
+            </a>
+        </div>
+
+        <p class="contact-email">
+            Email : <span>chuckmcgill113@gmail.com</span>
+        </p>
+    </section>
+
+
+
 
     <script src="script.js" defer></script>
 </body>
