@@ -16,5 +16,17 @@
     "date": "08/07/68 - 08/07/68",
     "place": "คณะเทคโนโลยีสารสนเทศ มหาวิทยาลัยศรีปทุม",
     "image": "img/img_cert/spu_cert.png"
+  },
+  {
+    "title": "Game Jam International x Eduverse",
+    "date": "23/10/68 - 26/10/68",
+    "place": "HAMSTER HUB",
+    "image": "img/img_cert/Gamejam.png"
+  },
+  {
+    "title": "NuuTor Cap x Game jam",
+    "date": "29/08/68 - 31/8/68",
+    "place": "HAMSTER HUB",
+    "image": "img/img_cert/Nuutor.png"
   }
 ]
